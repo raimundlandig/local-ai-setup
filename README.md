@@ -6,6 +6,8 @@ All components are free and open source and run without internet once downloaded
 
 **Our test machine:** office PC, Intel i5-10500, 32 GB RAM, no GPU, Windows 11.
 
+📄 **Slides of the talk:** [Local vs. Cloud AI in the Public Sector (PDF)](slides/Local-vs-Cloud-AI-TYPO3-Camp-Africa-2026.pdf)
+
 > 💬 **Questions, ideas or your own experiences?** Join the [Discussions](https://github.com/raimundlandig/local-ai-setup/discussions) – every question is welcome.
 
 ## 1. Foundation
