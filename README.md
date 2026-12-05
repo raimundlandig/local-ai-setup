@@ -6,6 +6,8 @@ All components are free and open source and run without internet once downloaded
 
 **Our test machine:** office PC, Intel i5-10500, 32 GB RAM, no GPU, Windows 11.
 
+> 💬 **Questions, ideas or your own experiences?** Join the [Discussions](https://github.com/raimundlandig/local-ai-setup/discussions) – every question is welcome.
+
 ## 1. Foundation
 
 | What | Why | Download |
@@ -76,5 +78,9 @@ docker run -d --name open-webui -p 127.0.0.1:3000:8080 \
 ```
 
 In Open WebUI: create the first account (becomes admin) → *Workspace → Knowledge* → upload your documents → ask questions with `#` + knowledge base.
+
+## Questions & feedback
+
+Ask questions, share your hardware results or suggest better tools in the [Discussions](https://github.com/raimundlandig/local-ai-setup/discussions). Found a broken link? Please mention it there as well.
 
 *Links checked on 5 December 2026. Model sizes are approximate (4-bit quantised).*
